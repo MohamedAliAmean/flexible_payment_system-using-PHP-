@@ -1,0 +1,15 @@
+{
+    "name": "diab2/flexible_payment_system",
+    "autoload": {
+        "psr-4": {
+            "Diab2\\FlexiblePaymentSystem\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "MohamedAliAmean",
+            "email": "mdiab0109666@gmail.com"
+        }
+    ],
+    "require": {}
+}
